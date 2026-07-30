@@ -1,17 +1,13 @@
 # include<stdio.h>
 int main() {
-int n,temp,rev=0,rem;
-printf("enter the number");
-scanf("%d",&n);
-temp=n;
-while (n!=0){
-rem=n%10;
-revers=rev*10+rem;
-n=n/10;
+int year;
+printf("enter a year");
+scanf("%d",&year);
+if((year%400==0)||(year%4==0&&year%100!=0)){
+printf("%d is a leap year",year);
 }
-if(temp==rev)
-printf("palindrome");
-else
-printf("not palindrome ");
+else{
+printf (%d is not a leap year",year);
+}
 return 0;
 }
