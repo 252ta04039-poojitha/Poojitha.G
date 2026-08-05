@@ -1,19 +1,14 @@
 #include<stdio.h>
 int main()
 {
-int num;
-printf("enter the number");
-scanf("%d",&num);
-if (num>0)
-{
-printf("positive number");
-}
-elseif(num<0)
-{
-printf("negative number");
-}
-else{
-printf("zero");
-}
-return0;
+int a,b,temp;
+printf("enter the two numbers");
+scanf("%d%d",&a,&b);
+temp=a;
+a=b;
+b=temp;
+printf("after swapping");
+printf("a=%d",a);
+printf("b=%d",b);
+return 0;
 }
